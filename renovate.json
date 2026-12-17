@@ -1,6 +1,8 @@
 {
   "extends": ["config:recommended"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "automerge": true,
   "minimumReleaseAge": "3 days",
   "labels": ["dependencies"]
