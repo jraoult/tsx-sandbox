@@ -785,46 +785,45 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/react-router@npm:1.171.0":
-  version: 1.171.0
-  resolution: "@tanstack/react-router@npm:1.171.0"
+"@tanstack/react-router@npm:1.172.0":
+  version: 1.172.0
+  resolution: "@tanstack/react-router@npm:1.172.0"
   dependencies:
     "@tanstack/history": "npm:1.162.5"
     "@tanstack/react-store": "npm:^0.11.2"
-    "@tanstack/router-core": "npm:1.172.0"
-    isbot: "npm:^5.1.22"
+    "@tanstack/router-core": "npm:1.173.0"
   peerDependencies:
     react: ">=18.0.0 || >=19.0.0"
     react-dom: ">=18.0.0 || >=19.0.0"
-  checksum: 10c0/520b39bcd0cfa7b728a7d1214e9c3d59717fa581f6d2b4b9e7b5dfff37fce42e567466335e8bc5abd4063016fa049575877f989246f63ff48e5dcb3691b86db4
+  checksum: 10c0/bf86094d7d37605d4e23053264b23d75f9e9501d6b70b025f73f6033b01a98dce3b826ac159c71284d8451f9e7556aec5f082c2e346dc0404ede9d1ff763d632
   languageName: node
   linkType: hard
 
-"@tanstack/react-start-client@npm:1.168.46":
-  version: 1.168.46
-  resolution: "@tanstack/react-start-client@npm:1.168.46"
+"@tanstack/react-start-client@npm:1.168.47":
+  version: 1.168.47
+  resolution: "@tanstack/react-start-client@npm:1.168.47"
   dependencies:
-    "@tanstack/react-router": "npm:1.171.0"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/start-client-core": "npm:1.170.40"
+    "@tanstack/react-router": "npm:1.172.0"
+    "@tanstack/router-core": "npm:1.173.0"
+    "@tanstack/start-client-core": "npm:1.170.41"
   peerDependencies:
     react: ">=18.0.0 || >=19.0.0"
     react-dom: ">=18.0.0 || >=19.0.0"
-  checksum: 10c0/b6aeee6d58065a34381950e9aa5d1daeee50c648bbdc2cff68e0e84b3c96059f2ec707d54e4b5dd6ad7e320f4a3b887855d815614058ce52be578ea41dda453c
+  checksum: 10c0/35be77421acc8b2a54d47350697ba5749e945b87a6639a8ef15ca318932a6d6e7c0684275d0246e8fbe66685b290bc1408c0b5e14387eb965f39bce5f8ee919b
   languageName: node
   linkType: hard
 
-"@tanstack/react-start-rsc@npm:0.1.70":
-  version: 0.1.70
-  resolution: "@tanstack/react-start-rsc@npm:0.1.70"
+"@tanstack/react-start-rsc@npm:0.1.71":
+  version: 0.1.71
+  resolution: "@tanstack/react-start-rsc@npm:0.1.71"
   dependencies:
-    "@tanstack/react-router": "npm:1.171.0"
-    "@tanstack/router-core": "npm:1.172.0"
+    "@tanstack/react-router": "npm:1.172.0"
+    "@tanstack/router-core": "npm:1.173.0"
     "@tanstack/router-utils": "npm:1.163.0"
-    "@tanstack/start-client-core": "npm:1.170.40"
+    "@tanstack/start-client-core": "npm:1.170.41"
     "@tanstack/start-fn-stubs": "npm:1.162.0"
-    "@tanstack/start-plugin-core": "npm:1.173.1"
-    "@tanstack/start-storage-context": "npm:1.167.42"
+    "@tanstack/start-plugin-core": "npm:1.173.2"
+    "@tanstack/start-storage-context": "npm:1.167.43"
     pathe: "npm:^2.0.3"
   peerDependencies:
     "@rspack/core": ">=2.0.0-0"
@@ -839,36 +838,36 @@ __metadata:
       optional: true
     react-server-dom-rspack:
       optional: true
-  checksum: 10c0/34528d68f420dca01ed50a0d23b36c0e4be26799e266f869cb9704f33b128173c74ba9951176905e79b9921767d354ba07d3cb6d5ba1c90eada81fa3a9497344
+  checksum: 10c0/8956a5523498c4653cb90460e5545bb996cfef7c3835f908134f7760284e900a46e1342ff930c30edfe84887701410766d1db72faa4cae728013922755270e62
   languageName: node
   linkType: hard
 
-"@tanstack/react-start-server@npm:1.167.53":
-  version: 1.167.53
-  resolution: "@tanstack/react-start-server@npm:1.167.53"
+"@tanstack/react-start-server@npm:1.167.54":
+  version: 1.167.54
+  resolution: "@tanstack/react-start-server@npm:1.167.54"
   dependencies:
-    "@tanstack/react-router": "npm:1.171.0"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/start-server-core": "npm:1.169.46"
+    "@tanstack/react-router": "npm:1.172.0"
+    "@tanstack/router-core": "npm:1.173.0"
+    "@tanstack/start-server-core": "npm:1.170.0"
   peerDependencies:
     react: ">=18.0.0 || >=19.0.0"
     react-dom: ">=18.0.0 || >=19.0.0"
-  checksum: 10c0/5496cc51445b51d91973b7fc25864cf81703065b70db4a3cc38240777c566654c76c89b5f62fec8f843a8ff01bc8c1c7b702ad0b62fa8364f07c75db2160fbb7
+  checksum: 10c0/f3731dcc49d64a9476f06068cb3cde1411d439796446961f5b525b9c51baa379c627a1964db71482be0c07331addcfc5ac6c7702a3d5df40ea6542a9926cb0e9
   languageName: node
   linkType: hard
 
-"@tanstack/react-start@npm:1.170.1":
-  version: 1.170.1
-  resolution: "@tanstack/react-start@npm:1.170.1"
+"@tanstack/react-start@npm:1.170.2":
+  version: 1.170.2
+  resolution: "@tanstack/react-start@npm:1.170.2"
   dependencies:
-    "@tanstack/react-router": "npm:1.171.0"
-    "@tanstack/react-start-client": "npm:1.168.46"
-    "@tanstack/react-start-rsc": "npm:0.1.70"
-    "@tanstack/react-start-server": "npm:1.167.53"
+    "@tanstack/react-router": "npm:1.172.0"
+    "@tanstack/react-start-client": "npm:1.168.47"
+    "@tanstack/react-start-rsc": "npm:0.1.71"
+    "@tanstack/react-start-server": "npm:1.167.54"
     "@tanstack/router-utils": "npm:1.163.0"
-    "@tanstack/start-client-core": "npm:1.170.40"
-    "@tanstack/start-plugin-core": "npm:1.173.1"
-    "@tanstack/start-server-core": "npm:1.169.46"
+    "@tanstack/start-client-core": "npm:1.170.41"
+    "@tanstack/start-plugin-core": "npm:1.173.2"
+    "@tanstack/start-server-core": "npm:1.170.0"
     pathe: "npm:^2.0.3"
   peerDependencies:
     "@rsbuild/core": ^2.0.5
@@ -882,7 +881,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/b3b9a98d59a8374a4a63c2ba24c3195a1be44c63e79f90994332e10360e0edb0a4045be49fb1b625c600570b34aca1c2e73de98eb7a0f29dfc7ff644a15e666b
+  checksum: 10c0/c74ad6d8dc9b23390d913a83d449886d3db8af6436458e62803ca0c365534b636d966d5e83853c01068081fe37654975a43fc0b49181a4e9872a1638e9192bfe
   languageName: node
   linkType: hard
 
@@ -899,50 +898,51 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/router-core@npm:1.172.0":
-  version: 1.172.0
-  resolution: "@tanstack/router-core@npm:1.172.0"
+"@tanstack/router-core@npm:1.173.0":
+  version: 1.173.0
+  resolution: "@tanstack/router-core@npm:1.173.0"
   dependencies:
     "@tanstack/history": "npm:1.162.5"
     cookie-es: "npm:^3.0.0"
-    seroval: "npm:^1.6.7"
-    seroval-plugins: "npm:^1.6.7"
-  checksum: 10c0/e79dacbec07ce3513a3dfa44cc1d1c25dc3dec89294b79a030b61b902b4c4543cb418b66a01a325c0332c5c31f502189f7ad4aaf0c4de34e8565b891d6ad6b8d
+    isbot: "npm:^5.1.22"
+    seroval: "npm:^1.8.3"
+    seroval-plugins: "npm:^1.8.0"
+  checksum: 10c0/44a1d03dfbda6fc9d1e8d99e4398e3bfd1ab0a3cbdf62f78b7766702717ddcc4a5211603f732e015db63e47bd8f1e1200f4b6105af7bb17d30c56326e6e9f535
   languageName: node
   linkType: hard
 
-"@tanstack/router-generator@npm:1.169.1":
-  version: 1.169.1
-  resolution: "@tanstack/router-generator@npm:1.169.1"
+"@tanstack/router-generator@npm:1.169.2":
+  version: 1.169.2
+  resolution: "@tanstack/router-generator@npm:1.169.2"
   dependencies:
     "@babel/types": "npm:^7.29.8"
-    "@tanstack/router-core": "npm:1.172.0"
+    "@tanstack/router-core": "npm:1.173.0"
     "@tanstack/router-utils": "npm:1.163.0"
     "@tanstack/virtual-file-routes": "npm:1.162.0"
     jiti: "npm:^2.7.0"
     magic-string: "npm:^0.30.21"
     prettier: "npm:^3.9.6"
     zod: "npm:^4.5.4"
-  checksum: 10c0/ab86edbe90ed03dcac636ed15ad4dfec79d9443186aca342efde2a4a60c88710146d4c81f8e71eaa888d5f2327490620868fab80f7f55ec9d0db9e934b18088b
+  checksum: 10c0/47e5b104c452dbeda972a61f84a1be401f6bb0abd89dfe368538ecb87167241703e7f87d47f32f9cfbcdf85de4a849aa8888ba51678ca4c9bf419202148a295e
   languageName: node
   linkType: hard
 
-"@tanstack/router-plugin@npm:1.170.1":
-  version: 1.170.1
-  resolution: "@tanstack/router-plugin@npm:1.170.1"
+"@tanstack/router-plugin@npm:1.170.2":
+  version: 1.170.2
+  resolution: "@tanstack/router-plugin@npm:1.170.2"
   dependencies:
     "@babel/core": "npm:^7.29.7"
     "@babel/template": "npm:^7.29.7"
     "@babel/types": "npm:^7.29.8"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/router-generator": "npm:1.169.1"
+    "@tanstack/router-core": "npm:1.173.0"
+    "@tanstack/router-generator": "npm:1.169.2"
     "@tanstack/router-utils": "npm:1.163.0"
     chokidar: "npm:^5.0.0"
     unplugin: "npm:^3.5.0"
     zod: "npm:^4.5.4"
   peerDependencies:
     "@rsbuild/core": ">=1.0.2 || ^2.0.0"
-    "@tanstack/react-router": ^1.171.0
+    "@tanstack/react-router": ^1.172.0
     vite: ">=6.0.0"
     vite-plugin-solid: ^2.11.10 || ^3.0.0-0
     webpack: ">=5.92.0"
@@ -957,7 +957,7 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/d06a73966e34e09cde225c61e9168fc7c62c35a2da2fa7cfa8218647f07eed298545186d1c2381ed251b091409d9591f9e0915262ac9543ea930d7a2566e4418
+  checksum: 10c0/905f0df371b348f08f433cf499498a45777e2a71d0159f113196c3de9981af2c728a47e34458a17941ea202d5febb062fa7e335b6ac547b2ceb6faa1b668a475
   languageName: node
   linkType: hard
 
@@ -977,15 +977,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/start-client-core@npm:1.170.40":
-  version: 1.170.40
-  resolution: "@tanstack/start-client-core@npm:1.170.40"
+"@tanstack/start-client-core@npm:1.170.41":
+  version: 1.170.41
+  resolution: "@tanstack/start-client-core@npm:1.170.41"
   dependencies:
-    "@tanstack/router-core": "npm:1.172.0"
+    "@tanstack/router-core": "npm:1.173.0"
     "@tanstack/start-fn-stubs": "npm:1.162.0"
-    "@tanstack/start-storage-context": "npm:1.167.42"
-    seroval: "npm:^1.6.7"
-  checksum: 10c0/ff61a40da7e4a5878d4e4ca336202e126984d5d26e1c902dbf9e16bdc7e3dcc1d3878b48abe44a0d7abd87c12a6c765aed7167c628e48bcd435964c1b7bd5e4c
+    "@tanstack/start-storage-context": "npm:1.167.43"
+    seroval: "npm:^1.8.3"
+  checksum: 10c0/502ce6c4191ab9268dc5a47ea1196676f00d2db9c482c6e3110214cf05127f38d87ef90ceee445987d205ab23c5759d8e7b2945a07a4544e304de976d56b8ada
   languageName: node
   linkType: hard
 
@@ -996,24 +996,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/start-plugin-core@npm:1.173.1":
-  version: 1.173.1
-  resolution: "@tanstack/start-plugin-core@npm:1.173.1"
+"@tanstack/start-plugin-core@npm:1.173.2":
+  version: 1.173.2
+  resolution: "@tanstack/start-plugin-core@npm:1.173.2"
   dependencies:
     "@babel/code-frame": "npm:7.29.7"
     "@babel/core": "npm:^7.29.7"
     "@babel/types": "npm:^7.29.8"
     "@jridgewell/remapping": "npm:^2.3.5"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/router-generator": "npm:1.169.1"
-    "@tanstack/router-plugin": "npm:1.170.1"
+    "@tanstack/router-core": "npm:1.173.0"
+    "@tanstack/router-generator": "npm:1.169.2"
+    "@tanstack/router-plugin": "npm:1.170.2"
     "@tanstack/router-utils": "npm:1.163.0"
-    "@tanstack/start-server-core": "npm:1.169.46"
+    "@tanstack/start-server-core": "npm:1.170.0"
     exsolve: "npm:^1.1.3"
     lightningcss: "npm:^1.33.0"
     pathe: "npm:^2.0.3"
     picomatch: "npm:^4.0.7"
-    seroval: "npm:^1.6.7"
+    seroval: "npm:^1.8.3"
     source-map: "npm:^0.7.6"
     srvx: "npm:^1.0.0"
     tinyglobby: "npm:^0.2.17"
@@ -1029,31 +1029,31 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/2579089331d2114fb9d4d046e66fb7febd6df9287b2ac7332a7ecb91c05317962a81f3ca9de4f88e2c7f70f22c5c3195113b2aeee377bd6b59d99d79e571bfdf
+  checksum: 10c0/f15abeb162f59d13fd3ba915e0e2314b66c7e17acff2b6c1c256f01a34b2399fd02f7b037c6e98793f3b3fac726fd3587dd26b1c2a7a0dd1ae27dc99099ed925
   languageName: node
   linkType: hard
 
-"@tanstack/start-server-core@npm:1.169.46":
-  version: 1.169.46
-  resolution: "@tanstack/start-server-core@npm:1.169.46"
+"@tanstack/start-server-core@npm:1.170.0":
+  version: 1.170.0
+  resolution: "@tanstack/start-server-core@npm:1.170.0"
   dependencies:
     "@tanstack/history": "npm:1.162.5"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/start-client-core": "npm:1.170.40"
-    "@tanstack/start-storage-context": "npm:1.167.42"
+    "@tanstack/router-core": "npm:1.173.0"
+    "@tanstack/start-client-core": "npm:1.170.41"
+    "@tanstack/start-storage-context": "npm:1.167.43"
     cookie-es: "npm:^3.0.0"
     fetchdts: "npm:^0.2.0"
-    seroval: "npm:^1.6.7"
-  checksum: 10c0/2b0b3f57c99be597da8bd2c9706b26e1b45e84f0f07fc822a34e4be0a57fe6f748a7783f0eb7ea203f19827d8c671a5b8f4274ca2970bd8019531016c2ee69be
+    seroval: "npm:^1.8.3"
+  checksum: 10c0/10d221b3de5bf412d84f79c69230a0c1e26a89e7fa79518efb409f46a3177454391a3f7646409e5cad4dcb3d4fdd3e921f44b90f3730cac14a9a84a27e939299
   languageName: node
   linkType: hard
 
-"@tanstack/start-storage-context@npm:1.167.42":
-  version: 1.167.42
-  resolution: "@tanstack/start-storage-context@npm:1.167.42"
+"@tanstack/start-storage-context@npm:1.167.43":
+  version: 1.167.43
+  resolution: "@tanstack/start-storage-context@npm:1.167.43"
   dependencies:
-    "@tanstack/router-core": "npm:1.172.0"
-  checksum: 10c0/98b47618cc6ab52ad6814bc553e2a0a78c1525dfdf220efd97765f5d2f0494c3928d7c59d9962b55253110551fbce68805ac3cdfa641c447ae4274ed22cd946f
+    "@tanstack/router-core": "npm:1.173.0"
+  checksum: 10c0/b28b0a4e2c93dc3209ab8698867603cf8886dbc992a5a8290d0844cf32cf702ff22fcc580a00b774f021e24a228542a05e9aa520e75bb37e452d74a96e9a218c
   languageName: node
   linkType: hard
 
@@ -1092,8 +1092,8 @@ __metadata:
   resolution: "@tsx-sandbox/main@workspace:apps/main"
   dependencies:
     "@emotion/react": "npm:11.14.0"
-    "@tanstack/react-router": "npm:1.171.0"
-    "@tanstack/react-start": "npm:1.170.1"
+    "@tanstack/react-router": "npm:1.172.0"
+    "@tanstack/react-start": "npm:1.170.2"
     "@tsx-sandbox/ts-config": "workspace:^"
     "@types/node": "npm:26.6.12"
     "@types/react": "npm:19.3.4"
@@ -2866,19 +2866,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"seroval-plugins@npm:^1.6.7":
-  version: 1.6.8
-  resolution: "seroval-plugins@npm:1.6.8"
+"seroval-plugins@npm:^1.8.0":
+  version: 1.9.2
+  resolution: "seroval-plugins@npm:1.9.2"
   peerDependencies:
-    seroval: ^1.0
-  checksum: 10c0/1510c7b977bc4e3b1a1dd2841e600ba555ac02e74a0ea0378a782dc821fb11b3578b288a4aed7a5ead9998d0a6a3f8f5ee94338a949902cbb86e11fcf0ec8949
+    seroval: ^1.8.0
+  checksum: 10c0/766a0eb87f38b0fed97fee9aa5482a605d4eba45faf0917a3104c538fdb924a5200d0e4e58d1b27b335c6ab1d6cb7569ec6619344e06c90039543c9ad65cab0f
   languageName: node
   linkType: hard
 
-"seroval@npm:^1.6.7":
-  version: 1.6.8
-  resolution: "seroval@npm:1.6.8"
-  checksum: 10c0/c65f4ca1bd712d89c70c86df41bedc8270ee33cc8365c867761a9fe6310ab3b8c0fc43a48f6c1cea3cf9b5cc362714e7325e5f9275407303e4c51dfcebeb98b2
+"seroval@npm:^1.8.3":
+  version: 1.9.9
+  resolution: "seroval@npm:1.9.9"
+  checksum: 10c0/e615a8644e92d9701b72525487ed08b0252e06f3fd41c8b72186af10ff08b8ed8b341be75b2440fe05c3792f22e18a55e3fdc7773589b19b2f0cb18dded609be
   languageName: node
   linkType: hard
 
