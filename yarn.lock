@@ -1099,7 +1099,7 @@ __metadata:
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     "@vitejs/plugin-react": "npm:6.4.0"
-    mobx: "npm:7.1.9"
+    mobx: "npm:7.1.11"
     mobx-react: "npm:10.0.4"
     mobx-utils: "npm:6.1.1"
     react: "npm:19.3.1"
@@ -2435,10 +2435,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mobx@npm:7.1.9":
-  version: 7.1.9
-  resolution: "mobx@npm:7.1.9"
-  checksum: 10c0/276ba2c06c7286b03c0d027642a7cede3691462da246bca34a26ab133fd024763ba370c30876ae06eb0005f9ab4d87808da684dee4e50df1fc66194f5629fc05
+"mobx@npm:7.1.11":
+  version: 7.1.11
+  resolution: "mobx@npm:7.1.11"
+  checksum: 10c0/6cc591102e380c9f91e3daa77826de6b5022e20a297638bf647c244b22769890556b347f82fd4e1c4b8913cadccc2f60fae40cec8eaf343207fd55e4cc1463f1
   languageName: node
   linkType: hard
 
