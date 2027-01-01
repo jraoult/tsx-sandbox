@@ -22,7 +22,7 @@
     "@emotion/react": "11.14.0",
     "@tanstack/react-router": "1.172.1",
     "@tanstack/react-start": "1.170.3",
-    "mobx": "7.1.9",
+    "mobx": "7.1.11",
     "mobx-react": "10.0.4",
     "mobx-utils": "6.1.1",
     "react": "19.3.1",
